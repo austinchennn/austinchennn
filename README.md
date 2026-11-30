@@ -74,6 +74,12 @@ TeX          7 hrs                 ⣿⣿⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://github.com/himanshu748/omnidev"><strong>himanshu748/omnidev</strong></a><br/><br/><img src="https://img.shields.io/github/stars/himanshu748/omnidev?style=flat-square&amp;logo=github&amp;label=stars&amp;color=718096&amp;cacheSeconds=86400" alt="GitHub stars"/></td>
+<td align="center" width="33%"><a href="https://github.com/NevaMind-AI/memU"><strong>NevaMind-AI/memU</strong></a><br/><br/><img src="https://img.shields.io/github/stars/NevaMind-AI/memU?style=flat-square&amp;logo=github&amp;label=stars&amp;color=718096&amp;cacheSeconds=86400" alt="GitHub stars"/></td>
+<td align="center" width="33%"><a href="https://github.com/i-am-bee/beeai-framework"><strong>i-am-bee/beeai-framework</strong></a><br/><br/><img src="https://img.shields.io/github/stars/i-am-bee/beeai-framework?style=flat-square&amp;logo=github&amp;label=stars&amp;color=718096&amp;cacheSeconds=86400" alt="GitHub stars"/></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/MervinPraison/PraisonAI"><strong>MervinPraison/PraisonAI</strong></a><br/><br/><img src="https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=flat-square&amp;logo=github&amp;label=stars&amp;color=718096&amp;cacheSeconds=86400" alt="GitHub stars"/></td>
+<td align="center" width="33%"><a href="https://github.com/laaielichter/AgentHaven"><strong>laaielichter/AgentHaven</strong></a><br/><br/><img src="https://img.shields.io/github/stars/laaielichter/AgentHaven?style=flat-square&amp;logo=github&amp;label=stars&amp;color=718096&amp;cacheSeconds=86400" alt="GitHub stars"/></td>
 </tr>
 </tbody>
 </table>
